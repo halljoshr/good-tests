@@ -1,0 +1,18 @@
+[project]
+name = "loancalc"
+version = "0.1.0"
+description = "Teaching example: coverage percentage vs. test quality"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests_good"]
+
+[tool.coverage.run]
+branch = true
+source = ["loancalc"]
+
+[tool.coverage.report]
+show_missing = true
+precision = 1
+exclude_also = ['if __name__ == "__main__":']
